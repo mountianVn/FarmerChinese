@@ -1,0 +1,18 @@
+[
+  {
+    "hsk_level": "HSK1",
+    "hanzi": "再见",
+    "pinyin": "zai jian",
+    "meaning_vi": "tam biet",
+    "example_cn": "老师，再见！",
+    "example_vi": "Tam biet thay/co!"
+  },
+  {
+    "hsk_level": "HSK2",
+    "hanzi": "生日",
+    "pinyin": "sheng ri",
+    "meaning_vi": "sinh nhat",
+    "example_cn": "今天是我的生日。",
+    "example_vi": "Hom nay la sinh nhat cua toi."
+  }
+]
